@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CinePrimex</title><meta name="theme-color" content="#09090d">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><a class="brand" href="#"><span>▶</span> CinePrimex</a><nav><button data-view="home">Início</button><button data-view="movies">Filmes</button><button data-view="series">Séries</button><button data-view="anime">Animes</button><button data-view="channels">Canais</button><button data-view="sources">Add-ons</button></nav><div class="head-actions"><input id="search" placeholder="Buscar títulos…"><button id="manage">＋ Add-on</button></div></header>
+<main><section class="hero"><div><p class="eyebrow">SEU UNIVERSO DE ENTRETENIMENTO</p><h1>Descubra o que<br><span>assistir hoje.</span></h1><p>Explore catálogos conectados por add-ons compatíveis.</p><button id="hero-add">＋ Adicionar add-on</button></div></section>
+<div class="status" id="status">Carregue um add-on de catálogo para começar.</div><section class="section"><div class="section-title"><h2 id="heading">Destaques</h2><span id="count">0 títulos</span></div><div id="grid" class="grid"></div></section>
+<section id="sources-panel" class="section hidden"><div class="section-title"><h2>Seus add-ons</h2></div><p class="muted">Adicione endereços de add-ons Stremio compatíveis. O CinePrimex lê manifestos, catálogos e streams publicados por eles.</p><form id="addon-form"><input id="addon-url" type="url" placeholder="https://addon.exemplo/manifest.json" required><button>Adicionar</button></form><div id="addon-list"></div></section>
+</main><dialog id="modal"><form method="dialog" class="modal-head"><h2>Adicionar add-on</h2><button class="close">×</button></form><p>Informe o endereço do manifesto <code>manifest.json</code> de um add-on Stremio.</p><form id="modal-form"><input id="modal-url" type="url" placeholder="URL do manifest.json" required><button>Conectar</button></form><p class="muted small">Add-ons podem fornecer catálogos, metadados ou streams. O conteúdo depende do serviço conectado.</p></dialog>
+<dialog id="details"><button class="close detail-close">×</button><div id="detail-content"></div></dialog><script src="app.js"></script>
+</body></html>
